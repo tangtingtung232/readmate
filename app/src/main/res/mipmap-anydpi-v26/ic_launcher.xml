@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Adaptive icon for API 26+.
+    - background: solid Deep Navy (#0F1B3D) shape drawable
+    - foreground: per-density ic_launcher_foreground.png (open book + bookmark)
+    - monochrome: same foreground image; Android 13+ applies themed-icon tint
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_launcher_background" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground" />
+    <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
+</adaptive-icon>

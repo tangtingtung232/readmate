@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Adaptive icon foreground layer.
+    References the per-density ic_launcher_foreground.png bitmaps in each mipmap-* folder.
+    The foreground is drawn on top of the Deep Navy (#0F1B3D) background layer.
+-->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@mipmap/ic_launcher_foreground"
+    android:gravity="center" />

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Backup thumbnail for an empty category (no files or no thumbnails).
+    Converted from assets-src/thumbnail-cadangan/cadangan-kategori.svg.
+    Text label omitted (see ic_backup_pdf.xml note).
+    The SVG uses a transform="rotate(14 …)" on one spine; approximated here
+    without rotation since Android VD does not support per-group transforms
+    expressed as attribute strings with rotate() — the visual stays recognisable.
+    Requirements: 11.4
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+
+    <!-- Background -->
+    <path
+        android:pathData="M0,0 H300 V300 H0 Z"
+        android:fillColor="#E7ECF7" />
+
+    <!-- Left spine (white, slightly transparent) -->
+    <path
+        android:pathData="M70,88 H104 A7,7 0 0 1 104,200 H70 A7,7 0 0 1 70,88 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.75" />
+
+    <!-- Center spine (Sky Blue accent) -->
+    <path
+        android:pathData="M112,74 H146 A7,7 0 0 1 146,200 H112 A7,7 0 0 1 112,74 Z"
+        android:fillColor="#6AA3FF" />
+
+    <!-- Right spine (white, slightly transparent — rotated original approximated upright) -->
+    <path
+        android:pathData="M158,88 H192 A7,7 0 0 1 192,200 H158 A7,7 0 0 1 158,88 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.60" />
+
+    <!-- Shelf baseline -->
+    <path
+        android:pathData="M52,206 H248 A4.5,4.5 0 0 1 248,215 H52 A4.5,4.5 0 0 1 52,206 Z"
+        android:fillColor="#0F1B3D" />
+
+    <!-- Label pill -->
+    <path
+        android:pathData="M117,238 H183 A18,18 0 0 1 183,274 H117 A18,18 0 0 1 117,238 Z"
+        android:fillColor="#0F1B3D" />
+
+</vector>

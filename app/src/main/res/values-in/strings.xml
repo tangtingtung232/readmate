@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReadMate</string>
+
+    <!-- Intent dispatch (R2.2, R16.3) -->
+    <string name="error_no_app_to_open">Tidak ada aplikasi yang dapat membuka file ini</string>
+    <string name="open_with">Buka dengan</string>
+    <string name="share_via">Bagikan melalui</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">Batal</string>
+
+    <!-- Add files flow (R10.1, R10.3, R10.5, R10.6) -->
+    <string name="add_file">Tambah file</string>
+    <plurals name="add_files_choose_category_title">
+        <item quantity="other">Tambahkan %d file ke…</item>
+    </plurals>
+    <string name="add_files_new_category">Kategori baru</string>
+    <string name="add_files_new_category_name">Nama kategori</string>
+    <string name="add_files_error_name_empty">Masukkan nama kategori</string>
+    <string name="add_files_error_name_duplicate">Kategori dengan nama ini sudah ada</string>
+    <string name="add_files_confirm">Tambah</string>
+    <string name="add_files_summary">%1$d ditambahkan, %2$d dilewati (sudah ada di katalog)</string>
+    <!-- Category management (R7.1–R7.7, R8.2) -->
+    <string name="action_save">Simpan</string>
+    <string name="action_create">Buat</string>
+    <string name="action_delete">Hapus</string>
+    <string name="categories_section">Kategori</string>
+    <string name="category_uncategorized">Tanpa Kategori</string>
+    <string name="category_edit_title">Ubah kategori</string>
+    <string name="category_color_label">Warna</string>
+    <string name="category_icon_label">Ikon</string>
+    <string name="category_menu">Opsi kategori</string>
+    <string name="category_action_edit">Ganti nama atau tampilan</string>
+    <string name="category_delete_title">Hapus \"%1$s\"?</string>
+    <plurals name="category_delete_message">
+        <item quantity="other">%d file akan dipindahkan ke Tanpa Kategori. File aslinya tidak dihapus.</item>
+    </plurals>
+    <plurals name="category_file_count">
+        <item quantity="other">%d file</item>
+    </plurals>
+    <string name="category_selected">Dipilih</string>
+    <!-- Menu sampul kategori (R9.3, R9.4) -->
+    <string name="category_action_change_cover">Ganti gambar sampul</string>
+    <string name="category_action_auto_cover">Gunakan sampul otomatis</string>
+    <!-- Edit/hapus kategori dari halaman isi (R38.1) -->
+    <string name="action_edit_category">Edit kategori</string>
+    <string name="action_delete_category">Hapus kategori</string>
+    <!-- Nama swatch warna (urutan sama dengan CategorySwatches) -->
+    <string name="swatch_coral">Koral</string>
+    <string name="swatch_teal">Hijau toska</string>
+    <string name="swatch_amber">Kuning amber</string>
+    <string name="swatch_lavender">Lavender</string>
+    <string name="swatch_mint">Mint</string>
+    <string name="swatch_peach">Persik</string>
+    <string name="swatch_rose">Merah muda</string>
+    <string name="swatch_sage">Hijau sage</string>
+    <!-- Nama ikon kategori bawaan (R8.1) -->
+    <string name="cat_icon_belajar">Belajar</string>
+    <string name="cat_icon_excel">Excel</string>
+    <string name="cat_icon_programming">Programming</string>
+    <string name="cat_icon_bahasa">Bahasa</string>
+    <string name="cat_icon_agama">Agama</string>
+    <string name="cat_icon_pekerjaan">Pekerjaan</string>
+    <string name="cat_icon_keuangan">Keuangan</string>
+    <string name="cat_icon_novel">Novel dan Cerita</string>
+    <string name="cat_icon_komik">Komik dan Manga</string>
+    <string name="cat_icon_video">Video Tutorial</string>
+    <string name="cat_icon_musik">Musik dan Audio</string>
+    <string name="cat_icon_kesehatan">Kesehatan</string>
+    <string name="cat_icon_masakan">Masakan</string>
+    <string name="cat_icon_perjalanan">Perjalanan</string>
+    <string name="cat_icon_keluarga">Anak dan Keluarga</string>
+    <string name="cat_icon_teknologi">Teknologi</string>
+    <string name="cat_icon_sains">Sains</string>
+    <string name="cat_icon_sejarah">Sejarah</string>
+
+    <!-- Layar detail file (R2.5, R16.1, R16.2) -->
+    <string name="action_back">Kembali</string>
+    <string name="detail_title">Detail file</string>
+    <string name="detail_more_options">Opsi lainnya</string>
+    <string name="action_read">Baca</string>
+    <string name="action_watch">Tonton</string>
+    <string name="action_listen">Dengarkan</string>
+    <string name="action_open">Buka</string>
+    <string name="action_favorite">Favorit</string>
+    <string name="action_unfavorite">Hapus favorit</string>
+    <string name="action_pin">Sematkan</string>
+    <string name="action_unpin">Lepas sematan</string>
+    <string name="action_share">Bagikan</string>
+    <string name="status_unread">Belum dibaca</string>
+    <string name="status_reading">Sedang dibaca</string>
+    <string name="status_finished">Selesai</string>
+    <string name="file_not_found">File tidak ditemukan</string>
+    <string name="detail_section_note">Catatan</string>
+    <string name="detail_note_empty">Belum ada catatan</string>
+    <string name="detail_section_info">Info file</string>
+    <string name="detail_original_name">Nama file asli</string>
+    <string name="detail_type">Jenis</string>
+    <string name="detail_size">Ukuran</string>
+    <string name="detail_date_added">Tanggal ditambahkan</string>
+    <string name="detail_last_opened">Terakhir dibuka</string>
+    <string name="detail_open_count">Jumlah dibuka</string>
+    <string name="detail_never_opened">Belum pernah</string>
+    <string name="detail_unknown">Tidak diketahui</string>
+    <string name="type_pdf">PDF</string>
+    <string name="type_word">Word</string>
+    <string name="type_excel">Excel</string>
+    <string name="type_powerpoint">PowerPoint</string>
+    <string name="type_epub">EPUB</string>
+    <string name="type_text">Teks</string>
+    <string name="type_video">Video</string>
+    <string name="type_audio">Audio</string>
+
+    <!-- Menu per file dan dialognya (R3.1, R4.2, R15.2, R15.4, R16.4, R16.5) -->
+    <string name="file_menu_open_with">Buka dengan aplikasi lain</string>
+    <string name="file_menu_edit_title">Ubah judul</string>
+    <string name="file_menu_edit_note">Ubah catatan</string>
+    <string name="file_menu_change_status">Ubah status baca</string>
+    <string name="file_menu_move_category">Pindahkan ke kategori</string>
+    <string name="file_menu_view_detail">Lihat detail file</string>
+    <string name="file_menu_relink">Tautkan ulang file</string>
+    <string name="file_menu_remove">Hapus dari katalog</string>
+    <string name="file_title_label">Judul</string>
+    <string name="file_title_error_empty">Masukkan judul</string>
+    <string name="file_note_label">Catatan</string>
+    <string name="file_remove_title">Hapus \"%1$s\" dari katalog?</string>
+    <string name="file_remove_message">Entri hanya dihapus dari ReadMate. File asli di perangkat Anda tidak dihapus.</string>
+    <string name="action_remove">Hapus</string>
+
+    <!-- Favorit dan Pengaturan (R5.1, R6.1, R17.1–R17.3) -->
+    <string name="tab_favorites">Favorit</string>
+    <string name="tab_settings">Pengaturan</string>
+    <string name="favorites_empty_title">Belum ada favorit</string>
+    <string name="favorites_empty_message">Tandai file sebagai Favorit dari menu atau layar detailnya agar muncul di sini.</string>
+    <string name="action_ok">OK</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_theme">Tema</string>
+    <string name="language_english">English</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_follow_system">Ikuti sistem</string>
+    <string name="settings_about">Tentang</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_body">ReadMate menautkan file Anda di tempat aslinya. File tidak pernah disalin ke dalam aplikasi, dan dibuka dengan aplikasi lain yang terpasang di ponsel Anda.</string>
+
+    <!-- Tab navigasi (R12.1, R12.2) -->
+    <string name="tab_home">Beranda</string>
+    <string name="tab_collection">Koleksi</string>
+
+    <!-- Pencarian, tampilan, urutan, dan filter (R14.1, R14.4–R14.7) -->
+    <string name="search_hint">Cari judul dan catatan…</string>
+    <string name="action_search">Cari</string>
+    <string name="view_switch_list">Tampilkan sebagai daftar</string>
+    <string name="view_switch_grid">Tampilkan sebagai kisi</string>
+    <string name="action_sort">Urutkan</string>
+    <string name="sort_name_asc">Nama A–Z</string>
+    <string name="sort_recently_added">Baru ditambahkan</string>
+    <string name="sort_last_opened">Terakhir dibuka</string>
+    <string name="sort_most_opened">Paling sering dibuka</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_documents">Dokumen</string>
+    <string name="filter_all_status">Semua status</string>
+
+    <!-- Penanda kartu (R4.1, R14.2) -->
+    <string name="broken_link">Tautan rusak</string>
+    <string name="marker_pinned">Disematkan</string>
+
+    <!-- Bagian Beranda (R13.1, R22.1, R22.2, R22.3, R25.4) -->
+    <string name="home_continue">Lanjutkan membaca</string>
+    <string name="home_recent">Terbaru</string>
+    <string name="home_smart_collections">Koleksi Pintar</string>
+    <string name="summary_total">Total</string>
+    <string name="summary_reading">Dibaca</string>
+    <string name="smart_unfinished">Belum selesai</string>
+    <string name="smart_frequent">Sering dibuka</string>
+
+    <!-- Keadaan kosong (R18.9) -->
+    <string name="empty_catalog_title">Katalog Anda masih kosong</string>
+    <string name="empty_catalog_message">Tambahkan file PDF, Word, video, atau lainnya untuk mulai mengatur bacaan Anda.</string>
+    <string name="action_add_first_file">Tambah file pertama</string>
+    <string name="action_add_files">Tambah file</string>
+    <string name="empty_category">Kategori ini masih kosong</string>
+    <string name="empty_category_named">\"%1$s\" masih kosong</string>
+    <string name="empty_category_hint">Tambahkan file dan masukkan ke kategori ini untuk mengisinya.</string>
+    <string name="empty_no_results">Tidak ada hasil untuk \"%1$s\"</string>
+    <string name="empty_no_results_hint">Coba kata pencarian lain atau hapus filter.</string>
+    <string name="empty_no_filter_match">Tidak ada file yang cocok dengan filter saat ini</string>
+    <string name="empty_no_filter_match_hint">Pilih jenis atau status lain, atau hapus filter untuk melihat semua file.</string>
+    <string name="action_clear_filters">Hapus filter</string>
+</resources>

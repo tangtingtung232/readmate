@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Backup thumbnail for Word (.doc/.docx) files.
+    Converted from assets-src/thumbnail-cadangan/cadangan-word.svg.
+    Text label omitted (see ic_backup_pdf.xml note).
+    Requirements: 11.4
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+
+    <!-- Background -->
+    <path
+        android:pathData="M0,0 H300 V300 H0 Z"
+        android:fillColor="#E8EFF8" />
+
+    <!-- Document body -->
+    <path
+        android:pathData="M96,52 H176 L212,88 V218 A14,14 0 0 1 198,232 H96 A14,14 0 0 1 82,218 V66 A14,14 0 0 1 96,52 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Folded corner -->
+    <path
+        android:pathData="M176,52 L212,88 H188 A12,12 0 0 1 176,76 Z"
+        android:fillColor="#2B579A"
+        android:fillAlpha="0.35" />
+
+    <!-- Text line 1 -->
+    <path
+        android:pathData="M102,118 H192 A5,5 0 0 1 192,128 H102 A5,5 0 0 1 102,118 Z"
+        android:fillColor="#2B579A"
+        android:fillAlpha="0.28" />
+
+    <!-- Text line 2 -->
+    <path
+        android:pathData="M102,140 H172 A5,5 0 0 1 172,150 H102 A5,5 0 0 1 102,140 Z"
+        android:fillColor="#2B579A"
+        android:fillAlpha="0.18" />
+
+    <!-- Label pill -->
+    <path
+        android:pathData="M117,238 H183 A18,18 0 0 1 183,274 H117 A18,18 0 0 1 117,238 Z"
+        android:fillColor="#2B579A" />
+
+</vector>

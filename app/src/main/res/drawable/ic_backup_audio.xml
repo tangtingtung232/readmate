@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Backup thumbnail for audio files.
+    Converted from assets-src/thumbnail-cadangan/cadangan-audio.svg.
+    Text label omitted (see ic_backup_pdf.xml note).
+    Requirements: 11.4
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+
+    <!-- Background -->
+    <path
+        android:pathData="M0,0 H300 V300 H0 Z"
+        android:fillColor="#F0EBFA" />
+
+    <!--
+        Headphone arc: the SVG uses a stroke path with rounded linecaps.
+        Approximated here as a filled arc band by drawing two concentric arcs.
+        Original: M82,176 V138 A68,68 0,0,1 218,138 V176, stroke-width 17.
+        Inner radius ≈ 68-8.5 = 59.5, outer radius ≈ 68+8.5 = 76.5, pivot (150,138).
+    -->
+    <path
+        android:pathData="
+            M 82,176
+            L 82,138
+            A 68,68 0 0 1 218,138
+            L 218,176
+            L 201,176
+            L 201,138
+            A 51,51 0 0 0 99,138
+            L 99,176
+            Z"
+        android:fillColor="#7A5FBF" />
+
+    <!-- Left ear cup -->
+    <path
+        android:pathData="M62,158 H100 A17,17 0 0 1 100,224 H62 A17,17 0 0 1 62,158 Z"
+        android:fillColor="#7A5FBF" />
+
+    <!-- Right ear cup -->
+    <path
+        android:pathData="M200,158 H238 A17,17 0 0 1 238,224 H200 A17,17 0 0 1 200,158 Z"
+        android:fillColor="#7A5FBF" />
+
+    <!-- Label pill -->
+    <path
+        android:pathData="M106,238 H194 A18,18 0 0 1 194,274 H106 A18,18 0 0 1 106,238 Z"
+        android:fillColor="#7A5FBF" />
+
+</vector>

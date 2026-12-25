@@ -1,0 +1,30 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Catatan dan log kerja lokal
+*.log
+/LAPORAN-*.md
+/git-check.txt
+/verify*.txt
+/assets-src/
+/tools/
+/.kiro/
+
+# Jangan pernah publik
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+.env
+app/.jqwik-database
+/git-files.txt

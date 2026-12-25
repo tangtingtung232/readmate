@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Adaptive icon background layer — Deep Navy #0F1B3D.
+    Referenced by mipmap-anydpi-v26/ic_launcher.xml and ic_launcher_round.xml.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#0F1B3D" />
+</shape>

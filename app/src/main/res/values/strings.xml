@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReadMate</string>
+
+    <!-- Intent dispatch (R2.2, R16.3) -->
+    <string name="error_no_app_to_open">No app found to open this file</string>
+    <string name="open_with">Open with</string>
+    <string name="share_via">Share via</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Add files flow (R10.1, R10.3, R10.5, R10.6) -->
+    <string name="add_file">Add file</string>
+    <plurals name="add_files_choose_category_title">
+        <item quantity="one">Add %d file to…</item>
+        <item quantity="other">Add %d files to…</item>
+    </plurals>
+    <string name="add_files_new_category">New category</string>
+    <string name="add_files_new_category_name">Category name</string>
+    <string name="add_files_error_name_empty">Enter a category name</string>
+    <string name="add_files_error_name_duplicate">A category with this name already exists</string>
+    <string name="add_files_confirm">Add</string>
+    <string name="add_files_summary">%1$d added, %2$d skipped (already in catalog)</string>
+    <!-- Category management (R7.1–R7.7, R8.2) -->
+    <string name="action_save">Save</string>
+    <string name="action_create">Create</string>
+    <string name="action_delete">Delete</string>
+    <string name="categories_section">Categories</string>
+    <string name="category_uncategorized">Uncategorized</string>
+    <string name="category_edit_title">Edit category</string>
+    <string name="category_color_label">Color</string>
+    <string name="category_icon_label">Icon</string>
+    <string name="category_menu">Category options</string>
+    <string name="category_action_edit">Rename or restyle</string>
+    <string name="category_delete_title">Delete \"%1$s\"?</string>
+    <plurals name="category_delete_message">
+        <item quantity="one">%d file will be moved to Uncategorized. The file itself is not deleted.</item>
+        <item quantity="other">%d files will be moved to Uncategorized. The files themselves are not deleted.</item>
+    </plurals>
+    <plurals name="category_file_count">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+    <string name="category_selected">Selected</string>
+    <!-- Category cover menu (R9.3, R9.4) -->
+    <string name="category_action_change_cover">Change cover image</string>
+    <string name="category_action_auto_cover">Use automatic cover</string>
+    <!-- Category edit/delete from contents page (R38.1) -->
+    <string name="action_edit_category">Edit category</string>
+    <string name="action_delete_category">Delete category</string>
+    <!-- Curated swatch names (order matches CategorySwatches) -->
+    <string name="swatch_coral">Coral</string>
+    <string name="swatch_teal">Teal</string>
+    <string name="swatch_amber">Amber</string>
+    <string name="swatch_lavender">Lavender</string>
+    <string name="swatch_mint">Mint</string>
+    <string name="swatch_peach">Peach</string>
+    <string name="swatch_rose">Rose</string>
+    <string name="swatch_sage">Sage</string>
+    <!-- Built-in category icon names (R8.1) -->
+    <string name="cat_icon_belajar">Study</string>
+    <string name="cat_icon_excel">Excel</string>
+    <string name="cat_icon_programming">Programming</string>
+    <string name="cat_icon_bahasa">Language</string>
+    <string name="cat_icon_agama">Religion</string>
+    <string name="cat_icon_pekerjaan">Work</string>
+    <string name="cat_icon_keuangan">Finance</string>
+    <string name="cat_icon_novel">Novels &amp; Stories</string>
+    <string name="cat_icon_komik">Comics &amp; Manga</string>
+    <string name="cat_icon_video">Video Tutorials</string>
+    <string name="cat_icon_musik">Music &amp; Audio</string>
+    <string name="cat_icon_kesehatan">Health</string>
+    <string name="cat_icon_masakan">Cooking</string>
+    <string name="cat_icon_perjalanan">Travel</string>
+    <string name="cat_icon_keluarga">Kids &amp; Family</string>
+    <string name="cat_icon_teknologi">Technology</string>
+    <string name="cat_icon_sains">Science</string>
+    <string name="cat_icon_sejarah">History</string>
+
+    <!-- File detail screen (R2.5, R16.1, R16.2) -->
+    <string name="action_back">Back</string>
+    <string name="detail_title">File detail</string>
+    <string name="detail_more_options">More options</string>
+    <string name="action_read">Read</string>
+    <string name="action_watch">Watch</string>
+    <string name="action_listen">Listen</string>
+    <string name="action_open">Open</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_unfavorite">Unfavorite</string>
+    <string name="action_pin">Pin</string>
+    <string name="action_unpin">Unpin</string>
+    <string name="action_share">Share</string>
+    <string name="status_unread">Unread</string>
+    <string name="status_reading">Reading</string>
+    <string name="status_finished">Finished</string>
+    <string name="file_not_found">File not found</string>
+    <string name="detail_section_note">Note</string>
+    <string name="detail_note_empty">No note yet</string>
+    <string name="detail_section_info">File info</string>
+    <string name="detail_original_name">Original file name</string>
+    <string name="detail_type">Type</string>
+    <string name="detail_size">Size</string>
+    <string name="detail_date_added">Date added</string>
+    <string name="detail_last_opened">Last opened</string>
+    <string name="detail_open_count">Times opened</string>
+    <string name="detail_never_opened">Never</string>
+    <string name="detail_unknown">Unknown</string>
+    <string name="type_pdf">PDF</string>
+    <string name="type_word">Word</string>
+    <string name="type_excel">Excel</string>
+    <string name="type_powerpoint">PowerPoint</string>
+    <string name="type_epub">EPUB</string>
+    <string name="type_text">Text</string>
+    <string name="type_video">Video</string>
+    <string name="type_audio">Audio</string>
+
+    <!-- Per-file menu and dialogs (R3.1, R4.2, R15.2, R15.4, R16.4, R16.5) -->
+    <string name="file_menu_open_with">Open with another app</string>
+    <string name="file_menu_edit_title">Edit title</string>
+    <string name="file_menu_edit_note">Edit note</string>
+    <string name="file_menu_change_status">Change read status</string>
+    <string name="file_menu_move_category">Move to category</string>
+    <string name="file_menu_view_detail">View file detail</string>
+    <string name="file_menu_relink">Relink file</string>
+    <string name="file_menu_remove">Remove from catalog</string>
+    <string name="file_title_label">Title</string>
+    <string name="file_title_error_empty">Enter a title</string>
+    <string name="file_note_label">Note</string>
+    <string name="file_remove_title">Remove \"%1$s\" from catalog?</string>
+    <string name="file_remove_message">The entry is removed from ReadMate only. The original file on your device is not deleted.</string>
+    <string name="action_remove">Remove</string>
+
+    <!-- Favorites and Settings (R5.1, R6.1, R17.1–R17.3) -->
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_settings">Settings</string>
+    <string name="favorites_empty_title">No favorites yet</string>
+    <string name="favorites_empty_message">Mark a file as Favorite from its menu or detail screen to see it here.</string>
+    <string name="action_ok">OK</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="language_english">English</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_follow_system">Follow system</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_body">ReadMate links to your files where they already are. Files are never copied into the app, and they open with other apps installed on your phone.</string>
+
+    <!-- Navigation tabs (R12.1, R12.2) -->
+    <string name="tab_home">Home</string>
+    <string name="tab_collection">Collection</string>
+
+    <!-- Search, view toggle, sort, and filters (R14.1, R14.4–R14.7) -->
+    <string name="search_hint">Search titles and notes…</string>
+    <string name="action_search">Search</string>
+    <string name="view_switch_list">Switch to list view</string>
+    <string name="view_switch_grid">Switch to grid view</string>
+    <string name="action_sort">Sort</string>
+    <string name="sort_name_asc">Name A–Z</string>
+    <string name="sort_recently_added">Recently added</string>
+    <string name="sort_last_opened">Last opened</string>
+    <string name="sort_most_opened">Most opened</string>
+    <string name="filter_all">All</string>
+    <string name="filter_documents">Documents</string>
+    <string name="filter_all_status">All statuses</string>
+
+    <!-- Card markers (R4.1, R14.2) -->
+    <string name="broken_link">Broken link</string>
+    <string name="marker_pinned">Pinned</string>
+
+    <!-- Home sections (R13.1, R22.1, R22.2, R22.3, R25.4) -->
+    <string name="home_continue">Continue reading</string>
+    <string name="home_recent">Recent</string>
+    <string name="home_smart_collections">Smart Collections</string>
+    <string name="summary_total">Total</string>
+    <string name="summary_reading">Reading</string>
+    <string name="smart_unfinished">Unfinished</string>
+    <string name="smart_frequent">Frequently opened</string>
+
+    <!-- Empty states (R18.9) -->
+    <string name="empty_catalog_title">Your catalog is empty</string>
+    <string name="empty_catalog_message">Add PDF, Word, video, or other files to start organizing your reading.</string>
+    <string name="action_add_first_file">Add first file</string>
+    <string name="action_add_files">Add files</string>
+    <string name="empty_category">This category is empty</string>
+    <string name="empty_category_named">\"%1$s\" is empty</string>
+    <string name="empty_category_hint">Add files and assign them to this category to fill it.</string>
+    <string name="empty_no_results">No results for \"%1$s\"</string>
+    <string name="empty_no_results_hint">Try a different search or clear filters.</string>
+    <string name="empty_no_filter_match">No files match the current filters</string>
+    <string name="empty_no_filter_match_hint">Choose a different type or status, or clear filters to see all files.</string>
+    <string name="action_clear_filters">Clear filters</string>
+</resources>
