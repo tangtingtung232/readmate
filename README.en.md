@@ -20,7 +20,7 @@ The app works offline. Original files are not moved or copied, ReadMate only sto
 
 ## Download
 
-The latest APK is on the [Releases page](https://github.com/tangtingtung232/readmate/releases/latest). Android 8.0 or newer is required.
+No APK download yet. For now the app is built from source, see below. Android 8.0 or newer is required.
 
 ## Build from source
 
