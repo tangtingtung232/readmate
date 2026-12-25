@@ -1,5 +1,7 @@
 package com.tangtingtung.readmate.ui.screen
 
+import android.net.Uri
+import android.provider.OpenableColumns
 import androidx.annotation.StringRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -65,6 +67,8 @@ import com.tangtingtung.readmate.ui.theme.CardCornerRadius
 import com.tangtingtung.readmate.ui.theme.ReadMateTheme
 import com.tangtingtung.readmate.ui.viewmodel.CatalogViewModel
 import com.tangtingtung.readmate.ui.viewmodel.CategoryViewModel
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import com.tangtingtung.readmate.ui.util.categoryDisplayName
 import com.tangtingtung.readmate.ui.util.formatDateTimeLocalized
 import com.tangtingtung.readmate.ui.util.formatFileSizeLocalized
@@ -169,6 +173,18 @@ private fun FileDetailContent(
     onShare: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    // Entries added before sizes were recorded have sizeBytes = null; read the
+    // real size from the document provider so Detail does not show unknown
+    // for a file that is actually there.
+    val detailContext = LocalContext.current
+    var liveSizeBytes by remember(entry.id, entry.uri) { mutableStateOf<Long?>(null) }
+    LaunchedEffect(entry.id, entry.uri, entry.sizeBytes) {
+        if (entry.sizeBytes == null) {
+            liveSizeBytes = withContext(Dispatchers.IO) {
+                resolveDocumentSize(detailContext, entry.uri)
+            }
+        }
+    }
     val swatches = ReadMateTheme.categorySwatches
     val swatchColor = category?.let { swatches.getOrNull(it.colorSwatch) } ?: swatches.first()
     // Detail shows the entry's own image: Original Thumbnail, else the backup
@@ -294,7 +310,7 @@ private fun FileDetailContent(
                 stringResource(R.string.detail_type) to
                     stringResource(fileTypeLabelRes(entry.fileType)),
                 stringResource(R.string.detail_size) to
-                    formatFileSizeLocalized(entry.sizeBytes),
+                    formatFileSizeLocalized(entry.sizeBytes ?: liveSizeBytes),
                 stringResource(R.string.detail_date_added) to
                     formatDateTimeLocalized(entry.dateAdded),
                 stringResource(R.string.detail_last_opened) to
@@ -464,4 +480,40 @@ internal fun readStatusLabelRes(status: ReadStatus): Int = when (status) {
     ReadStatus.UNREAD -> R.string.status_unread
     ReadStatus.READING -> R.string.status_reading
     ReadStatus.FINISHED -> R.string.status_finished
+}
+
+/**
+ * Reads the real size of the document at [uriString] from its provider
+ * ([OpenableColumns.SIZE]), falling back to the asset file descriptor length.
+ * Returns null when the file cannot be reached, keeping the unknown
+ * placeholder honest for genuinely missing files.
+ */
+private fun resolveDocumentSize(context: android.content.Context, uriString: String): Long? {
+    val uri = Uri.parse(uriString)
+    try {
+        context.contentResolver.query(
+            uri,
+            arrayOf(OpenableColumns.SIZE),
+            null,
+            null,
+            null,
+        )?.use { cursor ->
+            if (cursor.moveToFirst()) {
+                val sizeIndex = cursor.getColumnIndex(OpenableColumns.SIZE)
+                if (sizeIndex >= 0 && !cursor.isNull(sizeIndex)) {
+                    val size = cursor.getLong(sizeIndex)
+                    if (size >= 0) return size
+                }
+            }
+        }
+    } catch (_: Exception) {
+        // Fall through to the descriptor length.
+    }
+    return try {
+        context.contentResolver.openAssetFileDescriptor(uri, "r")?.use { descriptor ->
+            descriptor.length.takeIf { it >= 0 }
+        }
+    } catch (_: Exception) {
+        null
+    }
 }

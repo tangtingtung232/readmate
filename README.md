@@ -1,4 +1,4 @@
-![ReadMate](images/banner.png)
+﻿![ReadMate](images/banner.png)
 
 # ReadMate
 
@@ -20,7 +20,7 @@ App ini offline. File asli tidak dipindah dan tidak disalin, ReadMate hanya meny
 
 ## Download
 
-APK belum tersedia untuk diunduh. Untuk sekarang app dibangun dari source, lihat bagian di bawah. Butuh Android 8.0 atau lebih baru.
+APK resmi bertanda tangan terbaru ada di [halaman Releases](https://github.com/tangtingtung232/readmate/releases/latest). Butuh Android 8.0 atau lebih baru.
 
 ## Membangun dari source
 

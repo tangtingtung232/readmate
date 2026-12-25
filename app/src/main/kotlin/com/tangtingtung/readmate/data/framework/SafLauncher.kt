@@ -135,6 +135,7 @@ class SafLauncher(
                 uri = uri.toString(),
                 displayName = displayName,
                 mime = mime,
+                sizeBytes = resolveSizeBytes(uri),
             )
         } catch (_: Exception) {
             null
@@ -163,5 +164,40 @@ class SafLauncher(
         }
         // Fallback: last path segment of the URI
         return uri.lastPathSegment ?: uri.toString()
+    }
+
+    /**
+     * Reads the size of [uri] from the document provider
+     * ([android.provider.OpenableColumns.SIZE]), falling back to the asset file
+     * descriptor length. Returns null when neither reports a size, so the UI can
+     * show an honest unknown placeholder instead of a made-up number.
+     */
+    private fun resolveSizeBytes(uri: Uri): Long? {
+        try {
+            contentResolver.query(
+                uri,
+                arrayOf(android.provider.OpenableColumns.SIZE),
+                null,
+                null,
+                null,
+            )?.use { cursor ->
+                if (cursor.moveToFirst()) {
+                    val sizeIndex = cursor.getColumnIndex(android.provider.OpenableColumns.SIZE)
+                    if (sizeIndex >= 0 && !cursor.isNull(sizeIndex)) {
+                        val size = cursor.getLong(sizeIndex)
+                        if (size >= 0) return size
+                    }
+                }
+            }
+        } catch (_: Exception) {
+            // Fall through to the descriptor length.
+        }
+        return try {
+            contentResolver.openAssetFileDescriptor(uri, "r")?.use { descriptor ->
+                descriptor.length.takeIf { it >= 0 }
+            }
+        } catch (_: Exception) {
+            null
+        }
     }
 }

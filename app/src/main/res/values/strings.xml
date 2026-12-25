@@ -147,6 +147,8 @@
     <string name="settings_about">About</string>
     <string name="settings_version">Version %1$s</string>
     <string name="settings_about_body">ReadMate links to your files where they already are. Files are never copied into the app, and they open with other apps installed on your phone.</string>
+    <string name="settings_update">Check for updates</string>
+    <string name="settings_update_body">Opens the latest ReadMate release page on GitHub in your browser.</string>
 
     <!-- Navigation tabs (R12.1, R12.2) -->
     <string name="tab_home">Home</string>

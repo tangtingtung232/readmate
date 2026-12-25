@@ -21,6 +21,8 @@ object AddFiles {
         val uri: String,
         val displayName: String,
         val mime: String,
+        /** Size in bytes reported by the document provider, null when unknown. */
+        val sizeBytes: Long? = null,
     )
 
     /**
@@ -150,7 +152,7 @@ object AddFiles {
                 fileType = fileTypeFrom(candidate.mime, extensionOf(candidate.displayName)),
                 title = titleFromFileName(candidate.displayName),
                 originalFileName = candidate.displayName,
-                sizeBytes = null,
+                sizeBytes = candidate.sizeBytes?.takeIf { it >= 0 },
                 categoryId = categoryId,
                 readStatus = ReadStatus.UNREAD,
                 isFavorite = false,

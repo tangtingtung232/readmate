@@ -1,6 +1,10 @@
 package com.tangtingtung.readmate.ui.screen
 
+import android.content.ActivityNotFoundException
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.widget.Toast
 import android.content.pm.PackageManager
 import android.os.Build
 import androidx.compose.foundation.clickable
@@ -125,6 +129,12 @@ fun SettingsScreen(
                     color = MaterialTheme.colorScheme.onSurface,
                 )
             }
+            HorizontalDivider(color = MaterialTheme.colorScheme.outline)
+            SettingsRow(
+                label   = stringResource(R.string.settings_update),
+                value   = stringResource(R.string.settings_update_body),
+                onClick = { openUpdatePage(context) },
+            )
         }
     }
 
@@ -164,6 +174,22 @@ fun SettingsScreen(
                 showThemeDialog = false
             },
         )
+    }
+}
+
+/** Latest-release page; stays valid when a signed APK is attached later. */
+private const val UPDATE_PAGE_URL =
+    "https://github.com/tangtingtung232/readmate/releases/latest"
+
+/**
+ * Opens the update page in the user's browser. The app itself stays offline:
+ * no INTERNET permission is needed because the browser does the fetching.
+ */
+private fun openUpdatePage(context: Context) {
+    try {
+        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(UPDATE_PAGE_URL)))
+    } catch (_: ActivityNotFoundException) {
+        Toast.makeText(context, UPDATE_PAGE_URL, Toast.LENGTH_LONG).show()
     }
 }
 

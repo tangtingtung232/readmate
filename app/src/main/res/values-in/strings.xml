@@ -144,6 +144,8 @@
     <string name="settings_about">Tentang</string>
     <string name="settings_version">Versi %1$s</string>
     <string name="settings_about_body">ReadMate menautkan file Anda di tempat aslinya. File tidak pernah disalin ke dalam aplikasi, dan dibuka dengan aplikasi lain yang terpasang di ponsel Anda.</string>
+    <string name="settings_update">Periksa pembaruan</string>
+    <string name="settings_update_body">Membuka halaman rilis ReadMate terbaru di GitHub lewat browser Anda.</string>
 
     <!-- Tab navigasi (R12.1, R12.2) -->
     <string name="tab_home">Beranda</string>
