@@ -145,6 +145,3 @@ ReadMate stores the link catalog, categories, reading status, and notes in a loc
 
 ReadMate is fully offline. No account, no ads, no analytics, and the app asks for neither internet permission nor broad storage permission. Files are picked through the Android system file picker, and ReadMate only stores links to files you picked yourself. Data never leaves the phone, except when you tap Check for updates, which opens the GitHub page in the browser.
 
-## Note
-
-ReadMate is made by Tangtingtung while learning to build Android apps. It is still being improved, bit by bit.
