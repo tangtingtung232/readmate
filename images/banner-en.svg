@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1600" height="640" fill="#0a162d"/>
+  <rect x="80" y="150" width="270" height="270" rx="56" fill="#16265c"/>
+  <rect x="155" y="240" width="34" height="130" fill="#0a162d"/>
+  <rect x="155" y="262" width="34" height="4" fill="#3d8bc2"/>
+  <rect x="155" y="272" width="34" height="4" fill="#3d8bc2"/>
+  <rect x="193" y="240" width="34" height="130" fill="#eef4fb"/>
+  <rect x="193" y="262" width="34" height="4" fill="#3d8bc2"/>
+  <rect x="193" y="272" width="34" height="4" fill="#3d8bc2"/>
+  <g transform="rotate(14 250 370)">
+    <rect x="233" y="240" width="34" height="130" fill="#3d8bc2"/>
+    <rect x="233" y="262" width="34" height="4" fill="#cfe4f7"/>
+    <rect x="233" y="272" width="34" height="4" fill="#cfe4f7"/>
+  </g>
+  <rect x="130" y="372" width="175" height="4" fill="#cfe4f7"/>
+  <text x="400" y="280" font-size="96" font-weight="700" fill="#eef4fb">ReadMate</text>
+  <text x="400" y="352" font-size="44" fill="#a8ccf5">Your bookshelf, right on your phone</text>
+  <text x="400" y="415" font-size="38" fill="#cde0f5">Offline. Your files stay where they are.</text>
+  <g>
+    <rect x="1160" y="180" width="62" height="390" rx="10" fill="#2f6fb3"/>
+    <rect x="1174" y="212" width="34" height="8" fill="#7fb2dd"/>
+    <rect x="1236" y="250" width="72" height="320" rx="10" fill="#1b3468"/>
+    <rect x="1252" y="282" width="40" height="8" fill="#5b84b8"/>
+    <rect x="1322" y="250" width="72" height="320" rx="10" fill="#1b3468"/>
+    <rect x="1338" y="282" width="40" height="8" fill="#5b84b8"/>
+    <rect x="1408" y="250" width="72" height="320" rx="10" fill="#21407c"/>
+    <rect x="1424" y="282" width="40" height="8" fill="#5b84b8"/>
+    <rect x="1494" y="250" width="52" height="320" rx="10" fill="#1b3468"/>
+    <rect x="1506" y="282" width="28" height="8" fill="#5b84b8"/>
+    <rect x="1532" y="90" width="56" height="480" rx="10" fill="#1b3468" transform="translate(-14 0)"/>
+    <rect x="1532" y="122" width="32" height="8" fill="#5b84b8"/>
+    <rect x="1140" y="578" width="440" height="10" fill="#6ea3d8"/>
+  </g>
+</svg>
