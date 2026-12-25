@@ -145,6 +145,3 @@ ReadMate menyimpan katalog tautan, kategori, status baca, dan catatan di basis d
 
 ReadMate offline sepenuhnya. Tidak ada akun, tidak ada iklan, tidak ada analytics, dan app tidak meminta izin internet maupun izin penyimpanan luas. File dipilih lewat pemilih berkas bawaan Android, dan ReadMate hanya menyimpan tautan ke file yang kamu pilih sendiri. Data tidak pernah keluar dari HP, kecuali saat kamu mengetuk Periksa pembaruan yang membuka halaman GitHub di browser.
 
-## Catatan
-
-ReadMate dibuat oleh Tangtingtung untuk belajar membuat app Android. Masih terus diperbaiki pelan-pelan.
